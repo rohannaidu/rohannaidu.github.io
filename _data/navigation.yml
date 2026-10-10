@@ -1,6 +1,9 @@
 # main links links
 main:
 
+  - title: "Research Group"
+    url: /group/
+
   - title: "Publications"
     url: /publications/    
                 
