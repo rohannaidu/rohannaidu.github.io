@@ -1,0 +1,28 @@
+---
+layout: single
+title: "Press"
+permalink: /press/
+author_profile: true
+excerpt: "Selected coverage of first galaxies, black hole stars, and the history of the Milky Way."
+---
+{% include base_path %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/press.css">
+
+<p>I am happy to receive inquiries at <a href="mailto:rnaidu@hawaii.edu">rnaidu@hawaii.edu</a>. No matter how small or large your publication is, if you're interested in covering our team's research I will talk to you. Recent interviews range from high school newspapers to national radio stations (selected coverage below).</p>
+
+<p>{% for topic in site.data.press %}<a href="#{{ topic.id }}">{{ topic.short }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+
+{% for topic in site.data.press %}
+<section class="press-section" id="{{ topic.id }}" aria-labelledby="{{ topic.id }}-title">
+  <h2 id="{{ topic.id }}-title">{{ topic.title }}</h2>
+  <figure class="press-figure">
+    <a href="{{ topic.source }}" aria-label="View image and coverage at {{ topic.source_name }}"><img src="{{ base_path }}{{ topic.image }}" alt="{{ topic.alt }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
+    <figcaption>{{ topic.caption }} Image: {{ topic.credit }} / <a href="{{ topic.source }}">{{ topic.source_name }}</a>.</figcaption>
+  </figure>
+  <ul>
+    {% for story in topic.articles %}
+    <li><a href="{{ story.url }}">{{ story.title }}</a> — {{ story.publication }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

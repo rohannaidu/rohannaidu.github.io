@@ -7,5 +7,8 @@ main:
   - title: "Publications"
     url: /publications/    
                 
+  - title: "Press"
+    url: /press/
+
   - title: "CV"
     url: /cv/

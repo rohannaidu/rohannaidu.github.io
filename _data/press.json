@@ -1,0 +1,167 @@
+[
+  {
+    "id": "black-hole-stars",
+    "number": "01",
+    "short": "Little Red Dots & Black Hole Stars",
+    "title": "Little Red Dots & Black Hole Stars",
+    "description": "The small red sources in Webb’s images that are opening a new chapter in black hole physics.",
+    "image": "/images/press/black-hole-star.jpg",
+    "alt": "Artist’s illustration of a glowing red black hole star against a dark background.",
+    "caption": "Artist impression of a black hole star.",
+    "credit": "Jose-Luis Olivares, MIT",
+    "source": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812",
+    "source_name": "MIT News",
+    "articles": [
+      {
+        "title": "Astronomers are mystified by little red dots in the sky",
+        "publication": "The Economist",
+        "url": "https://www.economist.com/science-and-technology/2026/11/04/astronomers-are-mystified-by-little-red-dots-in-the-sky"
+      },
+      {
+        "title": "Black Holes or Black Hole Stars? Astronomers Spar Over Webb Telescope’s ‘Little Red Dots.’",
+        "publication": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/"
+      },
+      {
+        "title": "Astronomers discover a new kind of cosmic object – a black hole ‘star’",
+        "publication": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/aug/12/astronomy-discovery-new-cosmic-object-black-hole-star"
+      },
+      {
+        "title": "Massive Black Holes May Have Started as Little Red Dots",
+        "publication": "The New York Times",
+        "url": "https://www.nytimes.com/2026/09/16/science/little-red-dots-black-holes.html"
+      },
+      {
+        "title": "Exotic black hole stars could explain the mystery of Little Red Dots",
+        "publication": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/what-are-jwsts-little-red-dots-astronomers-may-finally-have-an-answer/"
+      },
+      {
+        "title": "This week in science: A new black hole star, exercises for dementia, and winter shrews",
+        "publication": "NPR",
+        "url": "https://www.kosu.org/science/2026-08-21/this-week-in-science-a-new-black-hole-star-exercises-for-dementia-and-winter-shrews"
+      },
+      {
+        "title": "Astronomers discover a brand-new type of astrophysical object: A black hole star",
+        "publication": "MIT News",
+        "url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812"
+      }
+    ]
+  },
+  {
+    "id": "cosmic-dawn",
+    "number": "02",
+    "short": "First galaxies",
+    "title": "First Galaxies & Cosmic Dawn",
+    "description": "Looking back to the first few hundred million years, when the universe lit up with stars.",
+    "image": "/images/press/mom-z14.jpg",
+    "alt": "JWST image of the COSMOS field with a magnified inset identifying the distant galaxy MoM-z14.",
+    "caption": "MoM-z14, seen just 280 million years after the Big Bang, is currently the most distant galaxy known.",
+    "credit": "NASA, ESA, CSA, STScI, Rohan Naidu (MIT); image processing: Joseph DePasquale (STScI)",
+    "source": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+    "source_name": "NASA",
+    "articles": [
+      {
+        "title": "NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
+        "publication": "NASA on MoM-z14",
+        "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"
+      },
+      {
+        "title": "NASA’s Webb Draws Back Curtain on Universe’s Early Galaxies",
+        "publication": "NASA on GLASS-z12",
+        "url": "https://www.nasa.gov/universe/nasas-webb-draws-back-curtain-on-universes-early-galaxies/"
+      },
+      {
+        "title": "James Webb Space Telescope finds most distant galaxy ever detected: “It looks nothing like what we predicted”",
+        "publication": "Space.com",
+        "url": "https://www.space.com/astronomy/james-webb-space-telescope/james-webb-space-telescope-finds-most-distant-galaxy-ever-detected-it-looks-nothing-like-what-we-predicted"
+      },
+      {
+        "title": "JWST’s First Glimpses of Early Galaxies Could Break Cosmology",
+        "publication": "Scientific American Cover Story",
+        "url": "https://www.scientificamerican.com/article/jwsts-first-glimpses-of-early-galaxies-could-break-cosmology/"
+      },
+      {
+        "title": "JWST may have found the most ancient starlight we’ve ever seen—and it’s only the beginning",
+        "publication": "The Atlantic",
+        "url": "https://www.theatlantic.com/science/archive/2022/07/james-webb-telescope-image-most-distant-galaxy/670616/"
+      },
+      {
+        "title": "Standard Model of Cosmology Survives a Telescope’s Surprising Finds",
+        "publication": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/standard-model-of-cosmology-survives-jwsts-surprising-finds-20230120/"
+      },
+      {
+        "title": "The Biggest Discoveries in Physics in 2023",
+        "publication": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/the-biggest-discoveries-in-physics-in-2023-20231221/"
+      },
+      {
+        "title": "Early dark energy could resolve cosmology’s two biggest puzzles",
+        "publication": "MIT News",
+        "url": "https://news.mit.edu/2024/study-early-dark-energy-could-resolve-cosmologys-two-biggest-puzzles-0913"
+      },
+      {
+        "title": "JWST Discovers a Galaxy That Could Break Physics",
+        "publication": "Secrets of the Universe Video",
+        "url": "https://www.youtube.com/watch?v=vjcuQzZD7vI"
+      }
+    ]
+  },
+  {
+    "id": "milky-way",
+    "number": "03",
+    "short": "The Milky Way",
+    "title": "The Milky Way & Galactic Archaeology",
+    "description": "Reading the history of our galaxy in stellar streams, ancient collisions, and the dark matter beyond.",
+    "image": "/images/press/magellanic-stream.jpg",
+    "alt": "Illustration of the Magellanic Clouds trailing flowing streams of gas and stars through space.",
+    "caption": "The Magellanic stellar stream that had been sought for several decades, revealed by our 100k survey (PIs: Chandra & Naidu).",
+    "credit": "CfA / Melissa Weiss",
+    "source": "https://www.space.com/stars-discovered-in-magellanic-stream-first-time",
+    "source_name": "Space.com",
+    "articles": [
+      {
+        "title": "New Milky Way map reveals a wave of stars in our galaxy’s outer reaches",
+        "publication": "CNN",
+        "url": "https://whdh.com/news/new-milky-way-map-reveals-a-wave-of-stars-in-our-galaxys-outer-reaches/"
+      },
+      {
+        "title": "Astronomers Release New All-Sky Map of Milky Way’s Outer Reaches",
+        "publication": "NASA / JPL",
+        "url": "https://www.jpl.nasa.gov/news/astronomers-release-new-all-sky-map-of-milky-ways-outer-reaches/"
+      },
+      {
+        "title": "A mysterious river of gas flowing into the Milky Way has stars inside after all",
+        "publication": "Space.com",
+        "url": "https://www.space.com/stars-discovered-in-magellanic-stream-first-time"
+      },
+      {
+        "title": "Our Milky Way Galaxy’s Most Recent Major Collision",
+        "publication": "SciTechDaily",
+        "url": "https://scitechdaily.com/our-milky-way-galaxys-most-recent-major-collision/"
+      },
+      {
+        "title": "Astronomers Find Stars Cast Away from Galactic Neighbors",
+        "publication": "Sky & Telescope",
+        "url": "https://skyandtelescope.org/astronomy-news/astronomers-find-stars-cast-away-from-galactic-neighbors/"
+      },
+      {
+        "title": "Stars found hidden in huge cloud wrapped around the Milky Way",
+        "publication": "New Scientist",
+        "url": "https://www.newscientist.com/article/2382128-stars-found-hidden-in-huge-cloud-wrapped-around-the-milky-way/"
+      },
+      {
+        "title": "Astronomers chart an invisible ocean of dark matter swirling outside the Milky Way",
+        "publication": "Live Science",
+        "url": "https://www.livescience.com/cosmic-wake-tests-dark-matter.html"
+      },
+      {
+        "title": "Dark matter could be powering a galaxy that orbits the Milky Way",
+        "publication": "SYFY",
+        "url": "https://www.syfy.com/syfy-wire/dark-matter-powering-a-galaxy-orbiting-the-milky-way"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+/* Typography, headings, links, and page width come from the shared site theme. */
+.press-section { scroll-margin-top: 1.5em; }
+.press-figure { display: block; max-width: 540px; margin: 0 0 1.5em; }
+.press-figure > a { display: block; }
+.press-figure img { display: block; width: 100%; height: auto; }
+.press-figure figcaption { margin-top: 0.5em; }
